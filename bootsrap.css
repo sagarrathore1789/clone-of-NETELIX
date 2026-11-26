@@ -1,0 +1,391 @@
+*:after
+*:before{
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:hover,
+:active,
+:focus{
+    outline: 0 !important;
+    outline-offset:0;
+}
+ul,ol{
+    margin: 0;
+    padding: 0;
+}
+/*==== variable define =====*/
+:root{
+    --primary-color:#e61709;
+    --secondry-color:#bd190eee;
+    --third-color:#d3250e;
+    --white-color:#fff;
+    --text-color:#555;
+    --text-gray:#999;
+    --black-color:#000;
+    --primary-font:'roboto',sans-serif;
+    --secondry-font:'Quicksand',sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #000!important;
+    font-family: var(--primary-font);
+    font-size: 100%;
+    font-weight: 400;
+    background-color: var(--black-color);
+    text-align: justify;
+    font-family: var(--primary-font);
+}
+/*
+==============================
+custom scrollbar
+==============================
+*/
+::-webkit-scrollbar{
+    width: 0.625rem;
+}
+::-webkit-scrollbar-track{
+    background: white;
+}
+::-webkit-scrollbar-thumb{
+    background: var(--third-color);
+}
+
+/*
+========================================
+custom css design
+========================================
+*/
+hr{
+    height: 30px;
+    width: 100%;
+    background-color: #555;
+}
+h1{
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+h2{
+    font-weight: 700;
+    font-size:x-large;
+    text-transform: capitalize;
+    font-family: var(--secondry-font);
+    line-height: 3rem;
+}
+h3{
+    font-weight: 500;
+    font-size:3rem;
+    text-transform: capitalize;
+    font-family: var(--secondry-font);
+    color: var(--third-color);
+    line-height: 3rem; 
+    letter-spacing: 0.2px;  
+}
+h4{
+    color: var(--secondry-color);
+    font-family: var(--secondry-font);
+    text-transform: capitalize;
+    font-size: 18px;
+    font-weight:800;
+    margin-bottom: 0.5rem;
+}
+h5{
+    color: var(--text-color);
+    text-transform: capitalize;
+    font-family: var(--secondry-font);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+h6{
+    color: #4070f4;
+    font-family: var(--secondry-font);
+    text-transform: capitalize;
+    font-size: 20px;
+    font-weight:400;
+    margin-bottom: 0.5rem;
+}
+p{
+    font-size: 1.8rem;
+    color: var(--white-color);
+    line-height: 3rem;
+    letter-spacing: 0.2px;
+}
+.main-btn{
+    display: inline-block;
+    padding: 0.625rem 1.875rem;
+    line-height: 1.5625rem;
+    background-color: var(--primary-color);
+    border: 0.1875em solid var(--primary-color) ;
+    color: var(--white-color);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    box-shadow: 0px 2px 10px 1px rgb(0 0 0 /19%);
+    -webkit-transition: all .4s ease-out 0s;
+    -o-transition: all .4s ease-out 0s;
+    -moz-transition: all .4s ease-out 0s;
+    transition: all .4s ease-out 0s;
+}
+.white-btn{
+    padding: 0.625rem 1.875rem;
+    line-height: 25px;
+    background-color: var(--white-color);
+    border: 0.1875em solid var(--white-color) ;
+    color: var(--text-color);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    box-shadow: 0px 2px 10px 1px rgb(0 0 0 /19%);
+    -webkit-transition: all .4s ease-out 0s;
+    -o-transition: all .4s ease-out 0s;
+    -moz-transition: all .4s ease-out 0s;
+    transition: all .4s ease-out 0s;
+}
+.main-btn:hover{
+    background-color: transparent;
+    color: var(--primary-color);
+}
+.white-btn:hover{
+    background-color: transparent;
+    color: var(--primary-color);
+    border-color:var(--primary-color);
+}
+
+/*
+==================================================
+   header design
+==================================================*/
+.nav-link{
+    font-size: x-large;
+}
+a,a:hover{
+    text-decoration: none;  
+}
+a:hover{
+    color:var(--primary-color)!important;
+    font-size: large;
+    transition: all 0.4s;
+}
+
+.navigation-wrap{
+position: fixed;
+width: 100%;
+left: 0;
+z-index: 10000;
+-webkit-transition: all 0.3s ease-out;
+transition: all 0.3s ease-in-out;
+}
+.navigation-wrap.nav-item {
+    padding: 0 0.625rem;
+    transform:all 200ms linear ;
+}
+.navbar-toggler:focus{
+    outline:unset;
+    border: unset;
+    box-shadow: none;
+}
+.nav-link{
+    font-size:0.9375rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--secondry-color);
+    letter-spacing: 1px;
+
+}
+.navigation-wrap.main-btn{
+padding: 0.3125rem 1.4375rem;
+box-shadow: none;
+margin-left: 0.625rem; 
+}
+.navigation-wrap.scroll-on{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background:white;
+    box-shadow: 0 0.125rem 1.75rem 0 rgb(0, 0, 0,0.5);
+    transition: all .15s ease-in-out 0s;
+}
+
+.as{
+    font-size: 2.75rem;
+    color: var(--primary-color);
+    font-size: 50px;
+    background: linear-gradient(
+        to right,rgb(241, 40, 40),rgb(114, 7, 7) 30%,rgb(254, 69, 69));
+        background-size: 200% auto;
+        -webkit-background-clip:text;
+        -webkit-text-fill-color: transparent;
+        animation: font 5s  linear infinite ;    
+}
+@keyframes font{
+    15%{background-position: 0% 85%;}
+    50%{background-position: 80% 55%;}
+    80%{background-position: 0% 88%;}
+}
+
+.top-banner
+{
+    background-image: linear-gradient(
+        to bottom, rgba(0,0,0,0),
+             rgba(0,0,0.1)),
+             url("https://assets.nflxext.com/ffe/siteui/vlv3/77d35039-751f-4c3e-9c8d-1240c1ca6188/cf244808-d722-428f-80a9-052acdf158ec/IN-en-20231106-popsignuptwoweeks-perspective_alpha_website_medium.jpg")
+           ;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    padding:12.875rem 0 15.375rem;
+}
+.gh{
+    margin-top: 2%;
+    margin-left: 10%;
+}
+/*-------counter-section----*/
+.ga{
+    margin-top: 5%;
+}
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img{
+    height: 100%;
+    width: 100%;
+}
+.loging{
+    height: 80px;
+    width: 80px;
+    border:5px solid #e3e3e3;
+    border-radius: 50%;
+    border-top-color: #4070f4;
+    animation: spin 1.5s ease infinite;
+   
+}
+@keyframes spin{
+    100%{
+    transform: rotate(360deg);
+    }
+}
+.log{
+    border: solid 2px white;
+    border-radius: 40px 20px 40px 20px;
+    height: 100px;
+    width:450px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: black;
+}
+
+.img4{
+   height: 100%;
+   width: 100%;
+  
+}
+.form-group{
+    margin: 5%;
+}
+.grelary{
+    display: flex;
+    width: 40%;
+    height: 300px;
+    gap: 4px;
+    z-index: 1;
+}
+.grelary > img{
+    width: 20%;
+    height: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border:2px solid var(--white-color);
+    border-radius:5px;
+    transition: all ease  2s;
+  
+}
+.grelary > img:hover{
+    width: 100%;
+    scale: 1.5;
+
+}
+.im{
+    height: 350px;
+    width: 100%;
+    transform: rotateY(170deg);
+}
+.modal-content{
+    background-color: var(--text-color);
+    color: #fff;
+}
+.sa{
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+}
+.card{
+    background-color: #2b232393;
+    border: 2px solid #555;
+}
+.carousel-item > img{
+    height: 300px;
+    width: 100%;
+}
+.carousel-inner{
+    text-align: center;
+}
+.card > p {
+    font-size: x-large;
+}
+
+.ul{
+    display: flex;
+    border: bottom 10px solid black; 
+    height: 150px;
+    margin-top: 25%;
+    text-align: center;
+    justify-content: center;
+}
+.ul > .li{
+    width: 50px;
+    height: 50px;
+    background-color:rgb(150, 61, 61);
+    list-style: none;
+    margin: 0 10px;
+    border-radius: 50%;
+    animation: bouncy 2s linear infinite;
+}
+@keyframes bouncy{
+    0%{transform: translateY(0);}
+    50%{transform: translateY(-150px);}
+    100%{transform: translateY(0);}
+}
+.ul .li:nth-child(1){
+    animation-delay: 0.5s;
+    background-color: var(--primary-color);
+}
+.ul .li:nth-child(2){
+    animation-delay: 0.12s;
+    background-color: var(--white-color);
+}
+.ul .li:nth-child(3){
+    animation-delay: 0.4s;
+    background-color: var(--text-gray);
+}
+.ul .li:nth-child(4){
+    animation-delay: 0.12s;
+    background-color: var(--white-color);
+}
+.ul .li:nth-child(5){
+    animation-delay: 0.5s;
+    background-color: #d3250e;
+}
+#mylogin{
+    z-index: 9999;
+}

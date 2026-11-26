@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NETFLIX</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  
+    <link rel="stylesheet" href="bootsrap.css">
+   
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-dark bg-dark fixed-top navigation-wrap">
+            <div class="container">
+              <h2 class="as">NETFLIX</h2>
+              <div>
+                <button type="button" class="main-btn" data-toggle="modal" data-target="#mymodal">SignUp</button>
+                <button type="button" class="white-btn" data-toggle="modal" data-target="#mylogin">Login</button>
+              <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+            </div>
+
+              <div class="offcanvas offcanvas-end text-bg-dark" tabindex="1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+                
+                <div class="offcanvas-header">
+                  <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Dark offcanvas</h5>
+                  <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+                  <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                    
+                  
+                    <li class="nav-item">
+                      <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" aria-current="page" href="#FrequentlyAskedQuestions">Frequently Asked Questions</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="#movieslist" role="button" data-bs-toggle="dropdown" aria-expanded="false">Moives</a>
+                      <ul class="dropdown-menu dropdown-menu-dark">
+                        <li><a class="dropdown-item" href="#action">Action</a></li>
+                        <li><a class="dropdown-item" href="#horror">horror</a></li>
+                        <li>
+                        <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                      </ul>
+                    </li>
+                  </ul>
+                  <form class="d-flex mt-3" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="main-btn" type="submit">Search</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </nav>
+      </header>
+      <!----singup---->
+      <div class="modal fade" id="mymodal" style="margin-top: 5%; ">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h1 class="modal=title">NETFLIX</h1>
+                    <button class="close" type="button" data-dismiss="modal">X</button>
+                </div>
+
+                <div class="modal-body">
+
+                    <form class="form-horizontal" name="f">
+
+                        <div class="form-group">
+                    <label for="name">Enter Your Email Address Or Phone Number</label>
+                            <input type="text" class="form-control" name="name" placeholder="Enter Your Email Address Or Phone Number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Enter your password</label>
+                            <input type="text" class="form-control" name="password" placeholder="Enter Your Password" required>
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="button"  data-dismiss="modal" class="btn btn-danger">Close</button>
+                            <button type="submit"   class="btn btn-success" onchange="submit()">Submit</button>
+                        </div>
+                    </form></div></div></div></div></div>
+
+                    <div class="modal fade" id="mylogin" style="margin-top: 5%;">
+                      <div class="modal-dialog">
+                          <div class="modal-content">
+              
+                              <div class="modal-header">
+                                  <h1 class="modal=title">NETFLIX</h1>
+                                  <button class="close" type="button" data-dismiss="modal">X</button>
+                              </div>
+              
+                              <div class="modal-body">
+              
+                                  <form class="form-horizontal" name="f">
+              
+                                      <div class="form-group">
+                                  <label for="name">Enter Your Email Address</label>
+                                          <input type="text" class="form-control" name="name" placeholder="Enter Your Email Address " required>
+                                      </div>
+              
+                                  
+              
+                                      <div class="form-group">
+                                          <label for="password">Enter Password</label>
+                                          <input type="text" class="form-control" name="password" placeholder="enter your password" required>
+                                      </div>
+                                     
+                                      <div class="modal-footer">
+                                          <button type="button"  data-dismiss="modal" class="btn btn-danger">Close</button>
+                                          <button type="submit"   class="btn btn-success" onchange="submit()">Submit</button>
+                                      </div>
+                                  </form></div></div></div></div></div>
+
+      <!--section-1 top-banner--->
+<section id="home">
+  <div class="container-fluid px-0 top-banner">
+    <div class="container-fluid">
+
+      <div class="row" >
+        <div class="col-lg-8 col-md-8 col-sm-8" >
+
+            <p>Enjoy big movies, hit series and more from ₹ 149</p>
+            <p>Join today. Cancel anytime.</p>
+           
+            <div  class="mt-2">
+            <input type="text" class="col-lg-6" placeholder="search">
+
+            <button class="main-btn ms-lg-4 mt-4" type="button"><i class="fa-solid fa-play"></i> Get Started</button>
+        </div>
+
+      </div>
+      </div>
+  </div>
+  </div>
+  </section>
+  <!--section-2 counter-->
+  <hr>
+<section id="counter">
+ 
+    <div class="container ga">
+
+        <div class="row">
+        
+          <div class="col-lg-6 col-md-6 col-sm-6">
+        <h3>Enjoy on your TV</h3>
+        <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+        </div>
+
+        <div class="col-md-6">
+          <div id="carouselExampleFade1" class="carousel slide carousel-fade autoplay">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://reviewed-com-res.cloudinary.com/image/fetch/s--qHXTh5fQ--/b_white,c_limit,cs_srgb,f_auto,fl_progressive.strip_profile,g_center,q_auto,w_792/https://reviewed-production.s3.amazonaws.com/attachment/0a6d0c195c4549f6/Android-TV-body.jpg" class="d-block" alt="img">
+              <p>Smart Tv</p>
+  
+              </div>
+              <div class="carousel-item">
+                <img src="https://i.insider.com/5db8494ddee019495232b6d8?width=1136&format=jpeg" class="d-block" alt="img">
+              <p>PlayStation</p>
+              </div>
+              <div class="carousel-item">
+                <img src="https://www.lifewire.com/thmb/KyEpenYGGxWhuSfSzE5Ob5VHRIw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/001_how-to-log-out-of-netflix-on-xbox-adea9781d16e45309fd10a29ab8475a5.jpg" class="d-block" alt="img">
+                <p>Xbox</p>
+  
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade1" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade1" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>    </div>
+
+    </div>
+    </div>
+</section>
+
+<hr>
+
+<section id="counter">
+  <div class="container">
+  <div class="row">
+    <div class="col-lg-6 col-md-6 col-12">
+        <div class="img4">
+          <div class="img">
+          <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" height="100%" width="100%">
+        </div>
+        <div class="row">
+        <div class="log col-lg-6 col-md-6 col-12 " style="justify-content: center;">
+            <div>
+            <h4>Stranger Things</h4>
+            <h6>Downloading...</h6></div>
+            <div class="loging"></div>
+    </div>
+    </div>
+    </div>
+</div>
+
+<div class="col-lg-6 col-md-6 col-12">
+  <h5>Download your shows to watch offline</h5>
+  <p> Save your favourites easily and always have something to watch.</p>
+</div>
+</div>
+</div>
+</section>
+
+<hr style="margin-top: 5%;">
+
+<section id="top">
+
+  <div class="container ga">
+
+    <div class="row">
+
+      <div class="col-lg-6 col-md-6 col-12">
+       
+        <h3>Categories of movies</h3>
+           <p>How many movie type there-Action, Fantasy, Horror, Comedy, Romance, ScienceFiction, Sports, Thriller, Mystery, War, and Western.</p>
+      </div>
+
+      <div class="col-lg-6 col-md-6 col-12">
+
+        <div class="grelary col-md-6">
+          <img src="https://hips.hearstapps.com/hmg-prod/images/best-movies-on-netflix-right-now-the-adam-project-644053ba6404a.jpeg" alt="img" id="action">
+          <img src="https://m.media-amazon.com/images/M/MV5BMWEwNjhkYzYtNjgzYy00YTY2LThjYWYtYzViMGJkZTI4Y2MyXkEyXkFqcGdeQXVyNTM0OTY1OQ@@._V1_.jpg" alt="img">
+          <img src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8548776_p_v8_ad.jpg" alt="img">
+          <img src="https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg" alt="img">
+          <img src="https://m.media-amazon.com/images/S/pv-target-images/742a7cd32ea04db8bbb795b397e318bbdea24838d97a48360be6d5a62758a88f.jpg" alt="img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQaEFnTagipxGek320Ytdkfar67mGKRrTgb4YhvIq1bKxjGDZ5" alt="img">
+          <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv1gBc_zDDv_kf6KUf8YnDUZZqlj4-hf5BiSfdXh-MrXuLqQuj" alt="img"> 
+          <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA0NpgfAFYeqc_ASkpzVg1uI0UUikn7AFWojDen08Mb1xBkb5X" alt="img">
+          <img src="https://i.pinimg.com/originals/45/ae/31/45ae31f83e1df582e730dac0a9f37d14.jpg" alt="img" id="horror"> 
+          <img src="https://cdn.allhorror.com/uploads/2023/07/64bc73852afb564bc73852afb6.jpg" alt="img"> 
+
+        </div>
+      
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr style="margin-top: 5%;">
+<section id="everywhere">
+  <div class="container ga">
+    <div class="row">
+      
+      <div class="col-lg-6 col-md-6 col-sm-6">
+        <div id="carouselExampleFade" class="carousel slide carousel-fade autoplay">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://variety.com/wp-content/uploads/2021/10/Netflix-Play-Something-on-Android.png" class="d-block" alt="img">
+              <p>Watch everywhere</p>
+
+            </div>
+            <div class="carousel-item">
+              <img src="https://store-images.s-microsoft.com/image/apps.11196.9007199266246365.fc3e1dac-58ff-4db5-9d08-4cca1b6f53e3.470710fc-4dec-4479-8d36-a3e79acebd65" class="d-block" alt="img">
+              <p>Watch everywhere</p>
+
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1643208589889-0735ad7218f0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fHw%3D&w=1000&q=80" class="d-block" alt="img">
+              <p>Watch everywhere</p>
+
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>    </div>
+        <div class="col-lg-6 col-md-6 col-sm-6">
+          <h5>Watch everywhere</h5>
+          <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+          </div>
+    </div>
+  </div>
+</section>
+<hr>
+
+
+
+<section id="FrequentlyAskedQuestions">
+
+ <div class="container">
+  <div class="row" >
+
+    <div class="col-lg-12 col-md-4 col-12 m-2">
+      <button class="btn btn-dark col-lg-12" data-bs-toggle="collapse" href="#WhatisNetflix" type="button" ><h5 style="font-size: xx-large;">What is Netflix?</h5></button>
+
+        <div class="collapse fade m-2" id="WhatisNetflix">
+          <div class=" card card-body">
+          <p>  Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more – on thousands of internet-connected devices.</p>
+
+          <p> You can watch as much as you want, whenever you want, without a single ad – all for one low monthly price. There's always something new to discover, and new TV shows and movies are added every week!</p>
+          </div>
+        </div>
+        </div>
+    
+        <div class="col-lg-12 col-md-4 col-12 m-2">
+          <button class="btn btn-dark col-lg-12" data-bs-toggle="collapse" href="#HowmuchdoesNetflixcost?" type="button" ><h5 style="font-size: xx-large;">How much does Netflix cost?</h5></button>
+          <div class="collapse m-2" id="HowmuchdoesNetflixcost?">
+            <div class="card card-body">
+            <p>  Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹ 149 to ₹ 649 a month. No extra costs, no contracts.!</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-12 col-md-4 col-12 m-2">
+          <button class="btn btn-dark col-lg-12" data-bs-toggle="collapse" href="#where" type="button" ><h5 style="font-size: xx-large;">where can I watch</h5></button>
+          <div class="collapse m-2" id="where">
+            <div class="card card-body">
+             <p> Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more – on thousands of internet-connected devices.
+</p>
+               <p>You can watch as much as you want, whenever you want, without a single ad – all for one low monthly price. There's always something new to discover, and new TV shows and movies are added every week!           
+              </p> </div>
+          </div>
+        </div>
+
+        <div class="col-lg-12 col-md-12 col-sm-12 m-2">
+          <button class="btn btn-dark col-lg-12" data-bs-toggle="collapse" href="#camcel" type="button" ><h5 style="font-size: xx-large;">How do I camcel?</h5></button>
+          <div class="collapse m-2" id="camcel">
+            <div class="card card-body">
+          <p>  Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.
+          </p>  </div>
+          </div>
+        </div>
+
+        <div class="col-lg-12 col-md-12 col-sm-12 m-2">
+          <button class="btn btn-dark col-lg-12" data-bs-toggle="collapse" href="#watchNetflix" type="button" ><h5 style="font-size: xx-large;">what can I watch on Netflix</h5></button>
+          <div class="collapse m-2" id="watchNetflix">
+            <div class="card card-body">
+            <p>  Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹ 149 to ₹ 649 a month. No extra costs, no contracts.!
+           </p> </div>
+          </div>
+        </div>
+
+        <div class="col-lg-12 col-md-12 col-sm-12 m-2">
+          <button class="btn btn-dark col-lg-12" data-bs-toggle="collapse" href="#goodforkids" type="button" ><h5 style="font-size: xx-large;">Is Netflix good for kids</h5></button>
+          <div class="collapse m-2" id="goodforkids">
+            <div class="card card-body">
+              <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹ 149 to ₹ 649 a month. No extra costs, no contracts.!
+            </p></div>
+          </div>
+        </div>
+
+        <p class="ready mt-5 sa" >Ready to watch? Enter your email to create or restart your membership.</p>
+        
+        <div class="container-fluid sa">
+          <input type="text" class="col-md-6" placeholder="Email Address">
+          <button class="main-btn" type="button">Get Started</button>
+          </div>
+          </div>
+     </div>
+     </section>
+<hr>
+<section id="foot">
+<footer>
+  <div class="container ga">
+
+    
+<div class="row">
+      <div class="col-lg-6 col-md-6 col-12">
+      <ul class="ul">
+        <li class="li"></li>
+        <li class="li"></li>
+        <li class="li"></li>
+        <li class="li"></li>
+        <li class="li"></li>
+      </ul>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-lg-6 col-md-6 col-12">
+        <h1 class="as d-felx text-center" style="margin-top: -10%;">NETFLIX</h1>
+      </div>
+      </div>
+
+  </div>
+  
+  </footer>
+  <hr>
+     </section>
+</body>
+</html>
